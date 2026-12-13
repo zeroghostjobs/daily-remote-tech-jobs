@@ -1,0 +1,31 @@
+name: Daily Remote Tech Jobs Update
+
+on:
+  schedule:
+    - cron: "0 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Fetch fresh direct-ATS remote jobs
+        run: python3 scripts/update_jobs.py
+
+      - name: Commit and push updated README
+        run: |
+          git config user.name "ZeroGhostJobs Bot"
+          git config user.email "bot@zeroghostjobs.com"
+          git add README.md
+          git diff --staged --quiet || (git commit -m "chore: daily remote tech jobs update ($(date -u +'%Y-%m-%d'))" && git push)
