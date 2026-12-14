@@ -27,5 +27,5 @@ jobs:
         run: |
           git config user.name "ZeroGhostJobs Bot"
           git config user.email "bot@zeroghostjobs.com"
-          git add README.md
+          git add README.md jobs.json
           git diff --staged --quiet || (git commit -m "chore: daily remote tech jobs update ($(date -u +'%Y-%m-%d'))" && git push)

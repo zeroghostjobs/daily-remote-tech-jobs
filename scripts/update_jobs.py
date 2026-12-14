@@ -233,7 +233,27 @@ def main():
     ])
 
     README_PATH.write_text("\n".join(lines), encoding="utf-8")
-    print(f"Updated README.md with {len(diverse)} fresh remote jobs (from {len(all_jobs)} total matched).")
+
+    # Also export machine-readable jobs.json for developers & bots
+    json_payload = {
+        "updated_at": now_str,
+        "source": "https://zeroghostjobs.com",
+        "max_age_days": MAX_AGE_DAYS,
+        "total_matched": len(all_jobs),
+        "jobs": [
+            {
+                "company": j["company"],
+                "title": j["title"],
+                "location": j["location"],
+                "ats": j["ats"],
+                "age_days": j["age_days"],
+                "apply_url": j["url"],
+            }
+            for j in diverse
+        ],
+    }
+    (ROOT / "jobs.json").write_text(json.dumps(json_payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"Updated README.md and jobs.json with {len(diverse)} fresh remote jobs (from {len(all_jobs)} total matched).")
 
 
 if __name__ == "__main__":
