@@ -1,55 +1,255 @@
 {
-  "updated_at": "2026-12-17 13:54 UTC",
+  "updated_at": "2026-12-18 13:30 UTC",
   "source": "https://zeroghostjobs.com",
   "max_age_days": 14,
-  "total_matched": 421,
+  "total_matched": 399,
   "jobs": [
     {
       "company": "GitLab",
-      "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
-      "location": "Remote, Poland; Remote, United Kingdom",
+      "title": "Engineering Manager, GitLab Ecosystem",
+      "location": "Remote, United Kingdom",
       "ats": "Greenhouse",
       "age_days": 0,
-      "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8988355002"
-    },
-    {
-      "company": "GitLab",
-      "title": "Staff Solutions Architect, AI Subject Matter Expert",
-      "location": "Remote, France; Remote, Germany; Remote, Netherlands; Remote, Spain; Remote, United Kingdom",
-      "ats": "Greenhouse",
-      "age_days": 0,
-      "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8860196002"
+      "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8976624002"
     },
     {
       "company": "OpenAI",
-      "title": "Manufacturing & Quality Engineer, PCBA",
-      "location": "San Francisco",
+      "title": "Executive Recruiter, APAC & Japan",
+      "location": "Singapore",
       "ats": "Ashby",
       "age_days": 0,
-      "apply_url": "https://jobs.ashbyhq.com/openai/508164ae-7c60-4aec-bcc8-fca4db95c840"
+      "apply_url": "https://jobs.ashbyhq.com/openai/cd843946-276d-47ef-a188-f33266c64955"
     },
     {
-      "company": "Mercury",
-      "title": "Senior Engineering Manager - Reliability",
-      "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+      "company": "GitLab",
+      "title": "Intermediate Backend Engineer (Python), AI Platform: Evaluations",
+      "location": "Remote, Canada; Remote, United States",
       "ats": "Greenhouse",
       "age_days": 0,
-      "apply_url": "https://job-boards.greenhouse.io/mercury/jobs/6297109004"
+      "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8973357002"
+    },
+    {
+      "company": "Grafana Labs",
+      "title": "Enterprise Account Executive, Acquisition | Remote | Italy",
+      "location": "Italy (Remote)",
+      "ats": "Greenhouse",
+      "age_days": 0,
+      "apply_url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6300025004"
+    },
+    {
+      "company": "OpenAI",
+      "title": "Value Engineer, APAC",
+      "location": "Singapore",
+      "ats": "Ashby",
+      "age_days": 0,
+      "apply_url": "https://jobs.ashbyhq.com/openai/54d62cf0-405f-4436-9400-dccf783a8673"
     },
     {
       "company": "Cohere",
-      "title": "Forward Deployed Engineer - Product Infra",
+      "title": "Software Engineer, Product Infrastructure — Performance and Scalability",
+      "location": "Canada",
+      "ats": "Ashby",
+      "age_days": 0,
+      "apply_url": "https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91"
+    },
+    {
+      "company": "Cohere",
+      "title": "Software Engineer, Product Infrastructure — Reliability & Observability",
+      "location": "Toronto",
+      "ats": "Ashby",
+      "age_days": 0,
+      "apply_url": "https://jobs.ashbyhq.com/cohere/c0643e5b-41e0-468d-bec9-62f93eae841c"
+    },
+    {
+      "company": "Cohere",
+      "title": "Software Engineer, Product Infrastructure — Cloud Platform",
       "location": "Canada",
       "ats": "Ashby",
       "age_days": 0,
       "apply_url": "https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8"
     },
     {
+      "company": "OpenAI",
+      "title": "Senior Counsel, AI Product",
+      "location": "Washington, DC",
+      "ats": "Ashby",
+      "age_days": 0,
+      "apply_url": "https://jobs.ashbyhq.com/openai/36a746ab-66a6-4f3e-b164-3ca8fa9e0658"
+    },
+    {
+      "company": "Cohere",
+      "title": "Forward Deployed Engineer, Infrastructure Specialist (Public Sector)",
+      "location": "Ottawa",
+      "ats": "Ashby",
+      "age_days": 0,
+      "apply_url": "https://jobs.ashbyhq.com/cohere/52a2b83b-7537-4e88-af7b-e4e9630a96e0"
+    },
+    {
+      "company": "OpenAI",
+      "title": "Business Recruiter",
+      "location": "Seoul, South Korea",
+      "ats": "Ashby",
+      "age_days": 0,
+      "apply_url": "https://jobs.ashbyhq.com/openai/5ba77799-2f8d-40d5-b873-ee97f2d48311"
+    },
+    {
+      "company": "Notion",
+      "title": "Customer Security Assurance Analyst",
+      "location": "Seoul, South Korea",
+      "ats": "Ashby",
+      "age_days": 0,
+      "apply_url": "https://jobs.ashbyhq.com/notion/c2dbf320-838c-4740-8744-54393fc6f823"
+    },
+    {
+      "company": "Anthropic",
+      "title": "OT Security Engineer, Physical Security and Building Systems",
+      "location": "Remote-Friendly (Travel Required), United States",
+      "ats": "Greenhouse",
+      "age_days": 0,
+      "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5513121008"
+    },
+    {
+      "company": "Stripe",
+      "title": "Backend Engineer, Developer & End-user Experience Platform",
+      "location": "Toronto Canada, San Francisco, Remote in US, Remote in Canada",
+      "ats": "Greenhouse",
+      "age_days": 0,
+      "apply_url": "https://stripe.com/jobs/search?gh_jid=7292520"
+    },
+    {
+      "company": "Reddit",
+      "title": "Senior Product Manager, Ads Ranking",
+      "location": "Remote - United States",
+      "ats": "Greenhouse",
+      "age_days": 0,
+      "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8316020"
+    },
+    {
+      "company": "Perplexity",
+      "title": "Sovereign AI Lead, Europe & UK",
+      "location": "London",
+      "ats": "Ashby",
+      "age_days": 0,
+      "apply_url": "https://jobs.ashbyhq.com/Perplexity/f047cb7c-f736-45fd-90fe-731ab61a8264"
+    },
+    {
+      "company": "Perplexity",
+      "title": "AI Partnerships Lead",
+      "location": "San Francisco",
+      "ats": "Ashby",
+      "age_days": 0,
+      "apply_url": "https://jobs.ashbyhq.com/Perplexity/72fffe1a-8425-451a-a630-8671eb2a4a3a"
+    },
+    {
+      "company": "Substack",
+      "title": "Product Designer",
+      "location": "San Francisco (HQ)",
+      "ats": "Ashby",
+      "age_days": 0,
+      "apply_url": "https://jobs.ashbyhq.com/substack/446dc331-b0d1-4a33-a787-de5dc448fbc8"
+    },
+    {
+      "company": "Vercel",
+      "title": "Software Engineer, Trust & Safety",
+      "location": "Remote - United States",
+      "ats": "Greenhouse",
+      "age_days": 0,
+      "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/5788954004"
+    },
+    {
+      "company": "Notion",
+      "title": "Applied AI Architect, Enterprise",
+      "location": "San Francisco, California",
+      "ats": "Ashby",
+      "age_days": 0,
+      "apply_url": "https://jobs.ashbyhq.com/notion/f1c9385c-3be2-4f91-afdf-dadf302b5fe5"
+    },
+    {
+      "company": "GitLab",
+      "title": "Senior Product Manager, Authentication",
+      "location": "Remote, United Kingdom",
+      "ats": "Greenhouse",
+      "age_days": 0,
+      "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8987324002"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Applied AI Architect, Public Sector (State & Local Government)",
+      "location": "Boston, MA; New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA; Washington, DC",
+      "ats": "Greenhouse",
+      "age_days": 0,
+      "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5455618008"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Applied AI Architect, Public Sector (GovTech)",
+      "location": "Boston, MA; New York City, NY; Remote-Friendly, United States; San Francisco, CA; Seattle, WA; Washington, DC",
+      "ats": "Greenhouse",
+      "age_days": 0,
+      "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5460211008"
+    },
+    {
+      "company": "Stripe",
+      "title": "AI Transformation Lead, Marketing",
+      "location": "Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada",
+      "ats": "Greenhouse",
+      "age_days": 0,
+      "apply_url": "https://stripe.com/jobs/search?gh_jid=8499408"
+    },
+    {
+      "company": "Tailscale",
+      "title": "Senior Forward-Deployed Engineer, Digital & AI Sovereignty",
+      "location": "Remote (Canada); Remote (United Kingdom); Remote (United States)",
+      "ats": "Greenhouse",
+      "age_days": 0,
+      "apply_url": "https://job-boards.greenhouse.io/tailscale/jobs/4763147005"
+    },
+    {
+      "company": "Grafana Labs",
+      "title": "Senior Solutions Engineer, Acquisition | East Coast | Remote",
+      "location": "United States (Remote)",
+      "ats": "Greenhouse",
+      "age_days": 0,
+      "apply_url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6239632004"
+    },
+    {
+      "company": "Reddit",
+      "title": "Staff Data Scientist - Ads Measurement, Signals, Privacy",
+      "location": "Remote - Ontario, Canada",
+      "ats": "Greenhouse",
+      "age_days": 0,
+      "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8103609"
+    },
+    {
+      "company": "Reddit",
+      "title": "Staff Data Scientist - Ads Measurement, Signals, Privacy",
+      "location": "Remote - United States",
+      "ats": "Greenhouse",
+      "age_days": 0,
+      "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8072076"
+    },
+    {
+      "company": "GitLab",
+      "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
+      "location": "Remote, Poland; Remote, United Kingdom",
+      "ats": "Greenhouse",
+      "age_days": 1,
+      "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8988355002"
+    },
+    {
+      "company": "Mercury",
+      "title": "Senior Engineering Manager - Reliability",
+      "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+      "ats": "Greenhouse",
+      "age_days": 1,
+      "apply_url": "https://job-boards.greenhouse.io/mercury/jobs/6297109004"
+    },
+    {
       "company": "Tailscale",
       "title": "Group Product Manager, On-Prem",
       "location": "Remote (United States)",
       "ats": "Greenhouse",
-      "age_days": 0,
+      "age_days": 1,
       "apply_url": "https://job-boards.greenhouse.io/tailscale/jobs/4765278005"
     },
     {
@@ -57,7 +257,7 @@
       "title": "Group Product Manager, On-Prem",
       "location": "Remote (Canada)",
       "ats": "Greenhouse",
-      "age_days": 0,
+      "age_days": 1,
       "apply_url": "https://job-boards.greenhouse.io/tailscale/jobs/4765266005"
     },
     {
@@ -65,7 +265,7 @@
       "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | USA | Remote",
       "location": "United States (Remote)",
       "ats": "Greenhouse",
-      "age_days": 0,
+      "age_days": 1,
       "apply_url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6296985004"
     },
     {
@@ -73,47 +273,15 @@
       "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | UK | Remote",
       "location": "United Kingdom (Remote)",
       "ats": "Greenhouse",
-      "age_days": 0,
+      "age_days": 1,
       "apply_url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6296991004"
-    },
-    {
-      "company": "Grafana Labs",
-      "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Sweden | Remote",
-      "location": "Sweden (Remote)",
-      "ats": "Greenhouse",
-      "age_days": 0,
-      "apply_url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6296987004"
-    },
-    {
-      "company": "Grafana Labs",
-      "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Spain | Remote",
-      "location": "Spain (Remote)",
-      "ats": "Greenhouse",
-      "age_days": 0,
-      "apply_url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6296990004"
-    },
-    {
-      "company": "GitLab",
-      "title": "Backend Engineer, Source Code: Repository Services (Ruby)",
-      "location": "Remote, United Kingdom",
-      "ats": "Greenhouse",
-      "age_days": 0,
-      "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8912709002"
-    },
-    {
-      "company": "Tailscale",
-      "title": "Product Designer, Aperture",
-      "location": "Remote (Canada)",
-      "ats": "Greenhouse",
-      "age_days": 0,
-      "apply_url": "https://job-boards.greenhouse.io/tailscale/jobs/4764951005"
     },
     {
       "company": "Tailscale",
       "title": "Product Designer, Aperture",
       "location": "Remote (United States)",
       "ats": "Greenhouse",
-      "age_days": 0,
+      "age_days": 1,
       "apply_url": "https://job-boards.greenhouse.io/tailscale/jobs/4764947005"
     },
     {
@@ -121,7 +289,7 @@
       "title": "Executive Assistant, Engineering",
       "location": "San Francisco, California",
       "ats": "Ashby",
-      "age_days": 0,
+      "age_days": 1,
       "apply_url": "https://jobs.ashbyhq.com/temporal/6f3e885a-dd52-484d-90c7-bab3ed1e1203"
     },
     {
@@ -129,103 +297,31 @@
       "title": "Global Head of Design, Engineering, and Construction",
       "location": "Remote-Friendly (Travel Required), United States",
       "ats": "Greenhouse",
-      "age_days": 0,
+      "age_days": 1,
       "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5511457008"
-    },
-    {
-      "company": "GitLab",
-      "title": "Staff Solutions Architect AI Subject Matter Expert - Public Sector",
-      "location": "Remote, United States",
-      "ats": "Greenhouse",
-      "age_days": 0,
-      "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8976711002"
     },
     {
       "company": "Reddit",
       "title": "Machine Learning Engineer",
       "location": "Remote - Ontario, Canada",
       "ats": "Greenhouse",
-      "age_days": 0,
+      "age_days": 1,
       "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/7131934"
-    },
-    {
-      "company": "Reddit",
-      "title": "Machine Learning Engineer",
-      "location": "Remote - United States",
-      "ats": "Greenhouse",
-      "age_days": 0,
-      "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/7131932"
-    },
-    {
-      "company": "Reddit",
-      "title": "Backend Engineer III, User Safety",
-      "location": "Remote - United States",
-      "ats": "Greenhouse",
-      "age_days": 0,
-      "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8263445"
     },
     {
       "company": "ElevenLabs",
       "title": "Data Engineer",
       "location": "United Kingdom",
       "ats": "Ashby",
-      "age_days": 0,
+      "age_days": 1,
       "apply_url": "https://jobs.ashbyhq.com/ElevenLabs/e53c5be6-5c1a-4870-ad85-8397a1f201de"
-    },
-    {
-      "company": "OpenAI",
-      "title": "Data Scientist, Capacity Analysis & Tooling",
-      "location": "San Francisco",
-      "ats": "Ashby",
-      "age_days": 1,
-      "apply_url": "https://jobs.ashbyhq.com/openai/4948533f-1df6-49f7-af9e-a2da0e02ebca"
-    },
-    {
-      "company": "OpenAI",
-      "title": "Manager, Forward Deployed Engineering - UAE",
-      "location": "Abu Dhabi, UAE",
-      "ats": "Ashby",
-      "age_days": 1,
-      "apply_url": "https://jobs.ashbyhq.com/openai/a5d7531f-2440-49c4-90dd-6dd4039910de"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Anthropic Fellows Program, ML Systems & Reinforcement Learning",
-      "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA",
-      "ats": "Greenhouse",
-      "age_days": 1,
-      "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5183051008"
-    },
-    {
-      "company": "Reddit",
-      "title": "Senior Staff Engineer, Ads Formats, Catalogs and Safety",
-      "location": "Remote - United States",
-      "ats": "Greenhouse",
-      "age_days": 1,
-      "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8440092"
-    },
-    {
-      "company": "Cohere",
-      "title": "Forward Deployed Engineer - Product Infra - Performance",
-      "location": "Canada",
-      "ats": "Ashby",
-      "age_days": 1,
-      "apply_url": "https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91"
-    },
-    {
-      "company": "OpenAI",
-      "title": "Data Scientist, Forward Deployed Engineering",
-      "location": "San Francisco",
-      "ats": "Ashby",
-      "age_days": 1,
-      "apply_url": "https://jobs.ashbyhq.com/openai/795dbbc9-998d-4c9e-885a-5598553a186c"
     },
     {
       "company": "Stripe",
       "title": "OpenRouter Developer Product Marketing Manager",
       "location": "SF, NYC, Seattle, Remote",
       "ats": "Greenhouse",
-      "age_days": 1,
+      "age_days": 2,
       "apply_url": "https://stripe.com/jobs/search?gh_jid=8445145"
     },
     {
@@ -233,55 +329,23 @@
       "title": "People Systems Recruiting Administrator",
       "location": "US - Remote",
       "ats": "Greenhouse",
-      "age_days": 1,
+      "age_days": 2,
       "apply_url": "https://stripe.com/jobs/search?gh_jid=8469541"
-    },
-    {
-      "company": "Stripe",
-      "title": "GTM Recruiter, OpenRouter (Fixed Term)",
-      "location": "SF, NYC, CHI, US-Remote",
-      "ats": "Greenhouse",
-      "age_days": 1,
-      "apply_url": "https://stripe.com/jobs/search?gh_jid=8404131"
-    },
-    {
-      "company": "Stripe",
-      "title": "Platform Partner Marketing Manager",
-      "location": "US-Remote or San Francisco",
-      "ats": "Greenhouse",
-      "age_days": 1,
-      "apply_url": "https://stripe.com/jobs/search?gh_jid=8404125"
-    },
-    {
-      "company": "Cohere",
-      "title": "Forward Deployed Engineer - Product Infra - Reliability",
-      "location": "Toronto",
-      "ats": "Ashby",
-      "age_days": 1,
-      "apply_url": "https://jobs.ashbyhq.com/cohere/c0643e5b-41e0-468d-bec9-62f93eae841c"
     },
     {
       "company": "Linear",
       "title": "Solutions Engineer",
       "location": "North America",
       "ats": "Ashby",
-      "age_days": 1,
+      "age_days": 2,
       "apply_url": "https://jobs.ashbyhq.com/linear/a8041e0e-350e-47d0-9190-454089216fb8"
-    },
-    {
-      "company": "Cohere",
-      "title": "Forward Deployed Engineer, Agentic Platform",
-      "location": "San Francisco",
-      "ats": "Ashby",
-      "age_days": 1,
-      "apply_url": "https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9"
     },
     {
       "company": "Notion",
       "title": "Customer Security Assurance Analyst",
       "location": "Dublin, Ireland",
       "ats": "Ashby",
-      "age_days": 1,
+      "age_days": 2,
       "apply_url": "https://jobs.ashbyhq.com/notion/1ae1eab7-731f-4cf9-9a7c-adb22dc737c5"
     },
     {
@@ -289,7 +353,7 @@
       "title": "Senior Engineering Manager - Fraud",
       "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
       "ats": "Greenhouse",
-      "age_days": 1,
+      "age_days": 2,
       "apply_url": "https://job-boards.greenhouse.io/mercury/jobs/6293627004"
     },
     {
@@ -297,7 +361,7 @@
       "title": "Head of Channel Partnerships, Verticals & Platforms",
       "location": "San Francisco",
       "ats": "Ashby",
-      "age_days": 1,
+      "age_days": 2,
       "apply_url": "https://jobs.ashbyhq.com/Perplexity/966d8dc8-2edd-4729-9e13-50e03ac29140"
     },
     {
@@ -305,7 +369,7 @@
       "title": "QA Automation Engineer, Oracle ERP",
       "location": "San Francisco Bay Area or Remote (U.S.)",
       "ats": "Greenhouse",
-      "age_days": 1,
+      "age_days": 2,
       "apply_url": "https://job-boards.greenhouse.io/discord/jobs/8987422002"
     },
     {
@@ -313,7 +377,7 @@
       "title": "Full-Stack Engineer (Backend Leaning) - Poland",
       "location": "Poland",
       "ats": "Ashby",
-      "age_days": 1,
+      "age_days": 2,
       "apply_url": "https://jobs.ashbyhq.com/ElevenLabs/777342d9-9256-4227-8aaa-8bd8e4b6a08b"
     },
     {
@@ -321,7 +385,7 @@
       "title": "Full-Stack Engineer (Front-End Leaning) - Poland",
       "location": "Poland",
       "ats": "Ashby",
-      "age_days": 1,
+      "age_days": 2,
       "apply_url": "https://jobs.ashbyhq.com/ElevenLabs/ee02db36-19e1-4a0c-9b74-4cc8cda524df"
     },
     {
@@ -329,7 +393,7 @@
       "title": "Full-Stack Engineer - Poland",
       "location": "Poland",
       "ats": "Ashby",
-      "age_days": 1,
+      "age_days": 2,
       "apply_url": "https://jobs.ashbyhq.com/ElevenLabs/44f6bfc2-f5c3-45ff-98a2-229be504914b"
     },
     {
@@ -337,23 +401,15 @@
       "title": "Staff Product Designer - Personal Banking",
       "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
       "ats": "Greenhouse",
-      "age_days": 1,
+      "age_days": 2,
       "apply_url": "https://job-boards.greenhouse.io/mercury/jobs/6291979004"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Research Engineer / Scientist, Pretraining",
-      "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
-      "ats": "Greenhouse",
-      "age_days": 1,
-      "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5468947008"
     },
     {
       "company": "Supabase",
       "title": "API Engineer",
       "location": "Remote, AMER",
       "ats": "Ashby",
-      "age_days": 2,
+      "age_days": 3,
       "apply_url": "https://jobs.ashbyhq.com/supabase/620bcab3-787c-4ffe-bd37-5d45e209925e"
     },
     {
@@ -361,7 +417,7 @@
       "title": "Senior Developer Success Engineer",
       "location": "London, England",
       "ats": "Ashby",
-      "age_days": 2,
+      "age_days": 3,
       "apply_url": "https://jobs.ashbyhq.com/temporal/c20d9daa-7338-421f-8349-99a09235a39e"
     },
     {
@@ -369,7 +425,7 @@
       "title": "Senior Software Engineer - Banking Integration Platform",
       "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
       "ats": "Greenhouse",
-      "age_days": 2,
+      "age_days": 3,
       "apply_url": "https://job-boards.greenhouse.io/mercury/jobs/6292158004"
     },
     {
@@ -377,7 +433,7 @@
       "title": "Senior Software Engineer, AI Foundations - Agent Optimization",
       "location": "San Francisco, California",
       "ats": "Ashby",
-      "age_days": 2,
+      "age_days": 3,
       "apply_url": "https://jobs.ashbyhq.com/temporal/351a4688-4edf-4156-ac3f-53eb61cb1148"
     },
     {
@@ -385,7 +441,7 @@
       "title": "Software Engineer, Tech Lead Manager, Card Platform",
       "location": "New York, NY (HQ)",
       "ats": "Ashby",
-      "age_days": 2,
+      "age_days": 3,
       "apply_url": "https://jobs.ashbyhq.com/ramp/fd7189e2-dd3d-49af-a98a-7869a91f0bb1"
     },
     {
@@ -393,7 +449,7 @@
       "title": "Software Engineer, Backend, Billing",
       "location": "New York, NY (HQ)",
       "ats": "Ashby",
-      "age_days": 2,
+      "age_days": 3,
       "apply_url": "https://jobs.ashbyhq.com/ramp/8fda0ec7-e19f-4407-94b8-e1d2cfabdff1"
     },
     {
@@ -401,23 +457,15 @@
       "title": "SecOps Engineer (New Zealand/Australia/Japan)",
       "location": "Remote, APAC",
       "ats": "Ashby",
-      "age_days": 2,
+      "age_days": 3,
       "apply_url": "https://jobs.ashbyhq.com/supabase/92ed13d7-60f9-47e4-b952-bceae9f74230"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Data Center Mechanical Engineer",
-      "location": "Remote-Friendly (Travel Required), United States",
-      "ats": "Greenhouse",
-      "age_days": 5,
-      "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5508496008"
     },
     {
       "company": "Temporal",
       "title": "Manager, Platform Architecture",
       "location": "United States (Remote)",
       "ats": "Ashby",
-      "age_days": 5,
+      "age_days": 6,
       "apply_url": "https://jobs.ashbyhq.com/temporal/b69a5cca-fc99-40a0-92f8-6f8616369a8e"
     },
     {
@@ -425,7 +473,7 @@
       "title": "Developer Success Engineer",
       "location": "Remote or In-Office in San Francisco",
       "ats": "Ashby",
-      "age_days": 5,
+      "age_days": 6,
       "apply_url": "https://jobs.ashbyhq.com/Clerk/ed66dfef-9fd9-4f8d-9f28-1eb89788d033"
     },
     {
@@ -433,7 +481,7 @@
       "title": "Technical Recruiter",
       "location": "London",
       "ats": "Ashby",
-      "age_days": 5,
+      "age_days": 6,
       "apply_url": "https://jobs.ashbyhq.com/attio/d1f3257c-7bcc-4281-99da-3e21f86b0502"
     },
     {
@@ -441,7 +489,7 @@
       "title": "Senior Director of Engineering, Runtime",
       "location": "SF or Remote (US/Canada)",
       "ats": "Ashby",
-      "age_days": 6,
+      "age_days": 7,
       "apply_url": "https://jobs.ashbyhq.com/render/8d427a84-2bf7-43cc-aec0-7765a70af46f"
     },
     {
@@ -449,7 +497,7 @@
       "title": "Software Engineer - Spark (APAC)",
       "location": "Remote, APAC",
       "ats": "Ashby",
-      "age_days": 7,
+      "age_days": 8,
       "apply_url": "https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113"
     },
     {
@@ -457,7 +505,7 @@
       "title": "Software Engineer, International",
       "location": "New York, NY (HQ)",
       "ats": "Ashby",
-      "age_days": 7,
+      "age_days": 8,
       "apply_url": "https://jobs.ashbyhq.com/ramp/be75224c-854c-4a55-9da5-62ca2dcc09df"
     },
     {
@@ -465,7 +513,7 @@
       "title": "Research Engineer, Notion Labs",
       "location": "San Francisco, California",
       "ats": "Ashby",
-      "age_days": 7,
+      "age_days": 8,
       "apply_url": "https://jobs.ashbyhq.com/notion/f6181a34-210c-4b75-b7db-97042b76a8da"
     },
     {
@@ -473,7 +521,7 @@
       "title": "Security Engineer, Cloud",
       "location": "Remote - United States",
       "ats": "Greenhouse",
-      "age_days": 7,
+      "age_days": 8,
       "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6102335004"
     },
     {
@@ -481,23 +529,15 @@
       "title": "Security Software Engineer, Detection & Response",
       "location": "Remote - United States",
       "ats": "Greenhouse",
-      "age_days": 7,
+      "age_days": 8,
       "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6273062004"
-    },
-    {
-      "company": "Notion",
-      "title": "Data Scientist, Growth Marketing",
-      "location": "San Francisco, California",
-      "ats": "Ashby",
-      "age_days": 7,
-      "apply_url": "https://jobs.ashbyhq.com/notion/a44f0b68-2840-4fe6-ab39-72fa3797ece4"
     },
     {
       "company": "Deepgram",
       "title": "Staff Product Manager, Billing, Identity & Marketplace",
       "location": "USA - Remote",
       "ats": "Ashby",
-      "age_days": 7,
+      "age_days": 8,
       "apply_url": "https://jobs.ashbyhq.com/Deepgram/ea7228e9-02ec-4d6f-876c-17ad8ffec8bc"
     },
     {
@@ -505,7 +545,7 @@
       "title": "Head of Support Engineering (Remote Europe)",
       "location": "Germany",
       "ats": "Ashby",
-      "age_days": 8,
+      "age_days": 9,
       "apply_url": "https://jobs.ashbyhq.com/n8n/c0d382eb-aaab-49ac-b184-b2725144050c"
     },
     {
@@ -513,7 +553,7 @@
       "title": "Forward Deployed Engineer - US East Coast",
       "location": "Massachusetts, United States",
       "ats": "Ashby",
-      "age_days": 8,
+      "age_days": 9,
       "apply_url": "https://jobs.ashbyhq.com/n8n/98dc8c86-b135-4803-8044-1d6f6a631aa8"
     },
     {
@@ -521,7 +561,7 @@
       "title": "Staff Software Engineer, Safety Foundations",
       "location": "San Francisco Bay Area or Remote (U.S.)",
       "ats": "Greenhouse",
-      "age_days": 8,
+      "age_days": 9,
       "apply_url": "https://job-boards.greenhouse.io/discord/jobs/8948573002"
     },
     {
@@ -529,23 +569,15 @@
       "title": "Engineering Manager, Platform Security",
       "location": "Remote (West Coast)",
       "ats": "Greenhouse",
-      "age_days": 8,
+      "age_days": 9,
       "apply_url": "https://job-boards.greenhouse.io/discord/jobs/8649856002"
-    },
-    {
-      "company": "Discord",
-      "title": "Senior Software Engineer, Enterprise Platform",
-      "location": "San Francisco Bay Area or Remote (West Coast)",
-      "ats": "Greenhouse",
-      "age_days": 8,
-      "apply_url": "https://job-boards.greenhouse.io/discord/jobs/8958889002"
     },
     {
       "company": "Perplexity",
       "title": "Member of Technical Staff (Software Engineer, Voice Products)",
       "location": "San Francisco",
       "ats": "Ashby",
-      "age_days": 9,
+      "age_days": 10,
       "apply_url": "https://jobs.ashbyhq.com/Perplexity/aafb1cde-3545-4c6f-ac57-6a8d462199c3"
     },
     {
@@ -553,7 +585,7 @@
       "title": "Analytics Engineer",
       "location": "Boston",
       "ats": "Ashby",
-      "age_days": 9,
+      "age_days": 10,
       "apply_url": "https://jobs.ashbyhq.com/lovable/d92292d5-a9f5-4637-9d86-77e95bf66970"
     },
     {
@@ -561,7 +593,7 @@
       "title": "Knowledge Engineer, Customer Education",
       "location": "Remote U.S.",
       "ats": "Ashby",
-      "age_days": 9,
+      "age_days": 10,
       "apply_url": "https://jobs.ashbyhq.com/vanta/9e485a44-b0f8-4733-ab9a-1fc46a58c90e"
     },
     {
@@ -569,16 +601,8 @@
       "title": "Customer Support Engineer",
       "location": "Remote - Australia",
       "ats": "Greenhouse",
-      "age_days": 9,
+      "age_days": 10,
       "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6230763004"
-    },
-    {
-      "company": "Notion",
-      "title": "Software Engineer, Infrastructure Security",
-      "location": "San Francisco, California",
-      "ats": "Ashby",
-      "age_days": 9,
-      "apply_url": "https://jobs.ashbyhq.com/notion/6cc63b00-3a79-4f34-ae85-7b7283ecbf1d"
     },
     {
       "company": "Attio",
@@ -601,7 +625,7 @@
       "title": "Senior / Staff Product Designer",
       "location": "Europe",
       "ats": "Ashby",
-      "age_days": 12,
+      "age_days": 13,
       "apply_url": "https://jobs.ashbyhq.com/linear/ba8a41d2-4198-481a-a7f4-e09c5364ff7f"
     },
     {
@@ -609,7 +633,7 @@
       "title": "Software Engineer, Observability - Logging (Japan, Singapore)",
       "location": "Remote, APAC",
       "ats": "Ashby",
-      "age_days": 12,
+      "age_days": 13,
       "apply_url": "https://jobs.ashbyhq.com/supabase/58bdebab-b544-41df-8c25-de6c7ba60723"
     },
     {
@@ -617,7 +641,7 @@
       "title": "Technical Consultant, NetSuite | Strategic",
       "location": "Remote (US)",
       "ats": "Ashby",
-      "age_days": 13,
+      "age_days": 14,
       "apply_url": "https://jobs.ashbyhq.com/ramp/741dde51-4691-4a65-9dd5-44d01a887779"
     },
     {
@@ -625,7 +649,7 @@
       "title": "Solutions Engineer [Pre and Post-Sales] - SMB",
       "location": "London",
       "ats": "Ashby",
-      "age_days": 13,
+      "age_days": 14,
       "apply_url": "https://jobs.ashbyhq.com/attio/010b8206-5968-4a03-8052-d9339762f766"
     },
     {
@@ -633,40 +657,8 @@
       "title": "Software Engineer, Build Performance",
       "location": "SF or Remote (US/Canada)",
       "ats": "Ashby",
-      "age_days": 13,
+      "age_days": 14,
       "apply_url": "https://jobs.ashbyhq.com/render/73de6dd2-1c55-4061-ae71-275e6dead00d"
-    },
-    {
-      "company": "Perplexity",
-      "title": "Member of Technical Staff (Software Engineer, Privacy)",
-      "location": "Remote (United States)",
-      "ats": "Ashby",
-      "age_days": 13,
-      "apply_url": "https://jobs.ashbyhq.com/Perplexity/b36dddf5-83e6-465a-8009-01c32e284c44"
-    },
-    {
-      "company": "Sentry",
-      "title": "Senior Product Marketing Manager, AI Ecosystem",
-      "location": "San Francisco, California",
-      "ats": "Ashby",
-      "age_days": 14,
-      "apply_url": "https://jobs.ashbyhq.com/sentry/939a4f1c-7ba0-4746-880e-a012fb59afb3"
-    },
-    {
-      "company": "Substack",
-      "title": "Full Stack Software Engineer - Enterprise",
-      "location": "New York",
-      "ats": "Ashby",
-      "age_days": 14,
-      "apply_url": "https://jobs.ashbyhq.com/substack/c03094d4-9164-4cec-98d2-04d3e22da07d"
-    },
-    {
-      "company": "Render",
-      "title": "Technical Recruiter",
-      "location": "Remote: United States",
-      "ats": "Ashby",
-      "age_days": 14,
-      "apply_url": "https://jobs.ashbyhq.com/render/59234af4-4139-443d-9924-f39a7e39210d"
     }
   ]
 }
